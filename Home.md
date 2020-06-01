@@ -1,3 +1,3 @@
 ## Wiki for iDecide
 
-* Protocol
+* Data Dictionary
