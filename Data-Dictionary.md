@@ -1,4 +1,8 @@
 # Wiki for Data Dictionary
+
+> This wiki was modified on June 1.
+
+
 ## Contents
 * User
   - User
@@ -88,7 +92,7 @@ GPU
 | brand | ```String``` |  | Not Null | category of device(always9, gram...) |
 | year | ```int``` | | Not Null | year of produced
 | device_type | ```String``` |  | Not Null |  | 2in1, tablet
-| display_size | ```String``` |  | Nullable | inch |
+| display_size | ```float``` |  | Nullable | inch |
 | display_type | ```boolean``` | | Nullable | true: touchable/false: can not touch |
 | weight | ```float``` |  | Not Null | kg |
 | cpu_id | ```String``` |  | Not Null |  |
@@ -142,5 +146,27 @@ ex) weight 리뷰가 100 0 100 0 -> 50
 ## Part
 
 ### CPU
+| Field | Type | Key | Constraint | Description |
+|--------|--------|--------|--------|--------|
+| name | ```String``` | PK | Not Null | product code of the laptop |
+| manufacture | ```String``` |  | Not Null | Intel, AMD |
+| type | ```String``` |  | Not Null | i9, i7, i5, ... |
+| core | ```int``` |  | Not Null | num of core of the cpu |
+| score | ```String``` |  | Not Null | cpu 종류별로 점수 표 만들어놓은 사이트 있는데, 거기 참고해서 작성 |
+
+**OS**
+| Intel | AMD |
+|--------|--------|
 
 ### GPU
+| Field | Type | Key | Constraint | Description |
+|--------|--------|--------|--------|--------|
+| name | ```String``` | PK | Not Null | product code of the gpu |
+| manufacture | ```String``` |  | Not Null | Intel, AMD, NVIDIA |
+| type | ```String``` | | Not Null | ex) GeForce...
+| vram | ```int``` |  | Not Null | vram capacity |
+| score | ```String``` |  | Not Null | gpu 종류별로 점수 표 만들어놓은 사이트 있는데, 거기 참고해서 작성 |
+
+**manufacture**
+| Intel | AMD | NVIDIA |
+|--------|--------|--------|
