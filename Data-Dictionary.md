@@ -35,9 +35,13 @@ GPU
 |--------|--------|--------|--------|--------|
 | email | ```String``` | PK | Not Null | email that used to login |
 | nickname | ```String``` |  | Not Null | nickname of the user |
-| age | ```String``` |  | Not Null | age of the user |
-| gender | ```String``` |  | Not Null | gender of the user |
+| age | ```int``` |  | Not Null | age of the user |
+| gender | ```int``` |  | Not Null | gender of the user |
 | image | ```Uri``` |  | Nullable | profile image of the user |
+
+| gender | 0 | 1 | 2 |
+|--------|--------|--------|--------|
+| | 남자 | 여자 | 기타 |
 
 ### History
 | Field | Type | Key | Constraint | Description |
@@ -95,6 +99,12 @@ GPU
 | storage_type | ```boolean``` |  | Not Null | true: SSD/false: HDD |
 | OS | ```String``` |  | Not Null | Window/Mac/null |
 | tenkey | ```boolean``` |  | Not Null | true: have ten key/false: ten key less |
+
+| manufacture | 삼성전자 | LG전자 | ASUS | HP | 레노버 | DELL | GIGABYTE | APPLE | ACER | Microsoft | MSI | SONY | 디지탈클릭 | 베이직스 | 샤오미 | 이그닉 | 주연테크 | 포유디지탈 | 한성컴퓨터 | 화웨이 |
+|--------|--------|--------|--------|
+
+| device_type |  | |  |
+|--------|--------|--------|--------|
 
 ### Review
 **각 field 점수를 평균냄**
