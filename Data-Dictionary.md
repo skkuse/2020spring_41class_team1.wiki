@@ -64,18 +64,68 @@ GPU
 ### SearchResult
 | Field | Type | Key | Constraint | Description |
 |--------|--------|--------|--------|--------|
-| email | ```String``` | PK | Not Null | email that used to login |
-| query_id | ```String``` | PK/FK | Not Null | query id of the laptop |
-| product_code | ```String``` | PK/FK | Not Null | name of the laptop |
+| email | ```String``` | PK/FK | Not Null | email that used to login |
+| query_id | ```String``` | PK | Not Null | query id of the search result |
+| product_code | ```String``` | | Not Null | name of the laptop |
 | ranking | ```int``` |  | Not Null | ranking of the laptop(ordered by score) |
 | score | ```int``` | | Not Null | score of the laptop |
 
 ### Preference
+**여러개 선택인 경우 234 이런식으로 붙여서 string 만듦**
 | Field | Type | Key | Constraint | Description |
 |--------|--------|--------|--------|--------|
-| preference_id | ```String``` | PK | Not Null | preference id |
-|// have to decide preference type
+| email | ```String``` | PK/FK | Not Null | email that used to login |
+| query_id | ```String``` | PK/FK | Not Null | preference id |
+| budget | ```String``` |  | Not Null | preference id |
+| main_purpose | ```String``` |  | Not Null | preference id |
+| usage | ```String``` |  | Not Null | preference id |
+| placeOfUse | ```String``` |  | Not Null | preference id |
+| carry | ```String``` |  | Not Null | preference id |
+| weight | ```String``` |  | Not Null | 중복 가능 |
+| screenSize | ```String``` |  | Not Null ||
+| OS | ```String``` |  | Not Null |  |
+| feature | ```String``` |  | Not Null | 선호하는 브랜드 |
+| ranking | ```String``` |  | Not Null | preference중 중요한 순서대로 3개 선택 |
 
+| budget | 0 | 1 | 2 | 3 |
+|--------|--------|--------|--------|--------|
+| | ~50만원 | 50~100만원 | 100~150만원 | 150~200만원 |
+
+| main_purpose | 0 | 1 |
+|--------|--------|--------|
+| | 개인용 | 회사용 |
+
+| usage | 0 | 1 | 2 | 3 |
+|--------|--------|--------|--------|--------|
+| | 게임 | 문서작성 | 음악 및 동영상 | 사진 및 동영상 편집 |
+
+| placeOfUse | 0 | 1 | 2 | 3 | 4 |
+|--------|--------|--------|--------|--------|--------|
+| | 카페 | 회사 | 집 | 조용한 장소 | 어두운 장소 |
+
+| carry | 0 | 1 | 2 | 3 |
+|--------|--------|--------|--------|--------|
+| | 1주일에 1~2번 | 1주일에 3~4번 | 거의 매일 |
+
+| weight | 0 | 1 | 2 |
+|--------|--------|--------|--------|
+| | 가벼움(~1.4kg 이하) | 중간(1.4kg~2.0kg) | 무거움(2.0kg~) |
+
+| screenSize | 0 | 1 | 2 |
+|--------|--------|--------|--------|
+| | 작음(~13인치) | 중간(13~15인치) | 큼(15~17인치) |
+
+| OS | 0 | 1 | 2 |
+|--------|--------|--------|--------|
+| | 윈도우 | 맥 | 기타 |
+
+| feature | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|
+| | 삼성전자 | LG전자 | Acer | Asus | Dell | HP | Lenovo | MSI | Microsoft | Mac |
+
+| ranking | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|--------|--------|--------|--------|--------|--------|--------|--------|--------|
+| | 예산 | 사용목적 | 용도 | 사용장소 | 무게 | 화면크기 | 운영체제 | 브랜드 |
 
 <br/>
 
@@ -103,11 +153,11 @@ GPU
 | storage_type | ```boolean``` |  | Not Null | true: SSD/false: HDD |
 | OS | ```String``` |  | Not Null | Window/Mac/null |
 | tenkey | ```boolean``` |  | Not Null | true: have ten key/false: ten key less |
-| minPrice | ```int``` | | Not Null | |
+| minPrice | ```int``` | | Not Null | 단위: 천원|
 
 **manufacture**
-| 삼성전자 | LG전자 | Acer | Asus | Dell | HP | Lenovo | MSI | Microsoft | 
-|--------|--------|--------|--------|--------|--------|--------|--------|--------|
+| 삼성전자 | LG전자 | Acer | Asus | Dell | HP | Lenovo | MSI | Microsoft | Mac |
+|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|
 
 **OS**
 | Window 10 | Mac | Linux | Chrome | null |
