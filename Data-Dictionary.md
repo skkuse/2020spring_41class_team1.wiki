@@ -16,7 +16,8 @@
 User ┬ User
      ├ History
      ├ Cart
-     └ SearchResult
+     ├ SearchResult
+     └ Preference
 
 Laptop ┬ HardwareSpec
        ├ Review
@@ -40,24 +41,32 @@ Part ┬ CPU
 ### History
 | Field | Type | Key | Constraint | Description |
 |--------|--------|--------|--------|--------|
-| email | ```String``` | PK | Not Null | email that used to login |
+| email | ```String``` | PK/FK | Not Null | email that used to login |
+| query_id | ```String``` | PK/FK | Not Null | query id of the laptop |
+| preference_id | ```String``` | PK/FK | Not Null | preference id of the user |
 
 ### Cart
 | Field | Type | Key | Constraint | Description |
 |--------|--------|--------|--------|--------|
-| email | ```String``` | PK | Not Null | email that used to login |
-| nickname | ```String``` |  | Not Null | nickname of the user |
-| age | ```int``` |  | Not Null | age of the user |
-| gender | ```int``` |  | Not Null | gender of the user (0: 남자, 1: 여자, 2: 기타) |
-| image | ```Uri``` |  | Nullable | profile image of the user |
+| email | ```String``` | PK/FK | Not Null | email that used to login |
+| product_code | ```String``` | | Not Null | product code of the laptop |
+| number | ```int``` | | Not Null | increase numbers from the order registered in cart |
 
-### Search Result
+### SearchResult
 | Field | Type | Key | Constraint | Description |
 |--------|--------|--------|--------|--------|
-| search_query_id | ```String``` | PK/FK | Not Null | query id of the laptop |
+| email | ```String``` | PK | Not Null | email that used to login |
+| query_id | ```String``` | PK/FK | Not Null | query id of the laptop |
 | product_code | ```String``` | PK/FK | Not Null | name of the laptop |
 | ranking | ```int``` |  | Not Null | ranking of the laptop(ordered by score) |
 | score | ```int``` | | Not Null | score of the laptop |
+
+### Preference
+| Field | Type | Key | Constraint | Description |
+|--------|--------|--------|--------|--------|
+| preference_id | ```String``` | PK | Not Null | preference id |
+|// have to decide preference type
+
 
 <br/>
 
@@ -72,13 +81,13 @@ Part ┬ CPU
 | brand | ```String``` |  | Not Null | age of the user |
 | device_type | ```String``` |  | Not Null | gender of the user (0: 남자, 1: 여자, 2: 기타) |
 | display_size | ```Uri``` |  | Nullable | profile image of the user |
-
-| weight |
-| cpu |
-| gpu |
-| battery_size |
-| storage_size |
-| storage_type |
+| weight | ```String``` |  | Not Null | kg |
+| ram_size | ```String``` |  | Not Null | GB |
+| cpu_id | ```String``` |  | Not Null |  |
+| gpu_id | ```String``` |  | Nullable |  |
+| battery_size | ```String``` |  | Not Null | Wh |
+| storage_size | ```String``` |  | Not Null | GB |
+| storage_type | ```String``` |  | Not Null | SSD/HDD |
 
 
 
