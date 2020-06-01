@@ -4,17 +4,17 @@
 
 
 ## Contents
-* User
-  - User
-  - History
-  - Cart
-  - SearchResult
-* Laptop
-  - HardwareSpec
-  - Review
-  - VendorLink
-* CPU
-* GPU
+* [User](https://github.com/skkuse/2020spring_41class_team1/wiki/Data-Dictionary#user)
+  - [User](https://github.com/skkuse/2020spring_41class_team1/wiki/Data-Dictionary#user-1)
+  - [History](https://github.com/skkuse/2020spring_41class_team1/wiki/Data-Dictionary#history)
+  - [Cart](https://github.com/skkuse/2020spring_41class_team1/wiki/Data-Dictionary#cart)
+  - [SearchResult](https://github.com/skkuse/2020spring_41class_team1/wiki/Data-Dictionary#searchresult)
+* [Laptop](https://github.com/skkuse/2020spring_41class_team1/wiki/Data-Dictionary#laptop)
+  - [HardwareSpec](https://github.com/skkuse/2020spring_41class_team1/wiki/Data-Dictionary#hardwarespec)
+  - [Review](https://github.com/skkuse/2020spring_41class_team1/wiki/Data-Dictionary#review)
+  - [VendorLink](https://github.com/skkuse/2020spring_41class_team1/wiki/Data-Dictionary#vendorlink)
+* [CPU]
+* [GPU]
 
 ```
 User ┬ User
