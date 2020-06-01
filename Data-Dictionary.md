@@ -100,8 +100,10 @@ GPU
 | OS | ```String``` |  | Not Null | Window/Mac/null |
 | tenkey | ```boolean``` |  | Not Null | true: have ten key/false: ten key less |
 
-| manufacture | 삼성전자 | LG전자 | ASUS | HP | 레노버 | DELL | GIGABYTE | APPLE | ACER | Microsoft | MSI | SONY | 디지탈클릭 | 베이직스 | 샤오미 | 이그닉 | 주연테크 | 포유디지탈 | 한성컴퓨터 | 화웨이 |
-|--------|--------|--------|--------|
+| manufacture | 삼성전자 | LG전자 | Acer | Asus | Dell | HP | Lenovo | MSI | Microsoft | 
+|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|
+
+
 
 | device_type |  | |  |
 |--------|--------|--------|--------|
