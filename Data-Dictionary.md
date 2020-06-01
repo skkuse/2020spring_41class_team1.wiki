@@ -101,14 +101,17 @@ GPU
 | tenkey | ```boolean``` |  | Not Null | true: have ten key/false: ten key less |
 | minPrice | ```int``` | | Not Null | |
 
-| manufacture | 삼성전자 | LG전자 | Acer | Asus | Dell | HP | Lenovo | MSI | Microsoft | 
-|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|
+**manufacture**
+| 삼성전자 | LG전자 | Acer | Asus | Dell | HP | Lenovo | MSI | Microsoft | 
+|--------|--------|--------|--------|--------|--------|--------|--------|--------|
 
-| OS | Window 10 | Mac | Linux | Chrome | null |
-|--------|--------|--------|--------|--------|--------|
+**OS**
+| Window 10 | Mac | Linux | Chrome | null |
+|--------|--------|--------|--------|--------|
 
-| device_type | Ultrabook | Netbook/Tablet | High Performance | Linux | null |
-|--------|--------|--------|--------|--------|--------|
+**device_type**
+| Ultrabook | Netbook/Tablet | High Performance |
+|--------|--------|--------|
 
 
 ### Review
