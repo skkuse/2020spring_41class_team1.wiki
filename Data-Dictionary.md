@@ -74,7 +74,7 @@ GPU
 
 ## Laptop
 
-### Laptop
+### HardwareSpec
 **manufacture와 brand에 사용되는 용어는 일정하게**
 
 | Field | Type | Key | Constraint | Description |
