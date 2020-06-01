@@ -13,8 +13,8 @@
   - [HardwareSpec](https://github.com/skkuse/2020spring_41class_team1/wiki/Data-Dictionary#hardwarespec)
   - [Review](https://github.com/skkuse/2020spring_41class_team1/wiki/Data-Dictionary#review)
   - [VendorLink](https://github.com/skkuse/2020spring_41class_team1/wiki/Data-Dictionary#vendorlink)
-* [CPU]
-* [GPU]
+* [CPU](https://github.com/skkuse/2020spring_41class_team1/wiki/Data-Dictionary#cpu)
+* [GPU](https://github.com/skkuse/2020spring_41class_team1/wiki/Data-Dictionary#gpu)
 
 ```
 User ┬ User
