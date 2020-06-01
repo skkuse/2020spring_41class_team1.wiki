@@ -99,14 +99,17 @@ GPU
 | storage_type | ```boolean``` |  | Not Null | true: SSD/false: HDD |
 | OS | ```String``` |  | Not Null | Window/Mac/null |
 | tenkey | ```boolean``` |  | Not Null | true: have ten key/false: ten key less |
+| minPrice | ```int``` | | Not Null | |
 
 | manufacture | 삼성전자 | LG전자 | Acer | Asus | Dell | HP | Lenovo | MSI | Microsoft | 
 |--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|
 
+| OS | Window 10 | Mac | Linux | Chrome | null |
+|--------|--------|--------|--------|--------|--------|
 
+| device_type | Ultrabook | Netbook/Tablet | High Performance | Linux | null |
+|--------|--------|--------|--------|--------|--------|
 
-| device_type |  | |  |
-|--------|--------|--------|--------|
 
 ### Review
 **각 field 점수를 평균냄**
