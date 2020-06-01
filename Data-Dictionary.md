@@ -8,9 +8,8 @@
 * Laptop
   - HardwareSpec
   - Review
-* Part
-  - CPU
-  - GPU
+* CPU
+* GPU
 
 ```
 User ┬ User
@@ -23,8 +22,9 @@ Laptop ┬ HardwareSpec
        ├ Review
        └ VendorLink
 
-Part ┬ CPU
-     └ GPU
+CPU
+
+GPU
 ```
 
 ## User
@@ -34,8 +34,8 @@ Part ┬ CPU
 |--------|--------|--------|--------|--------|
 | email | ```String``` | PK | Not Null | email that used to login |
 | nickname | ```String``` |  | Not Null | nickname of the user |
-| age | ```int``` |  | Not Null | age of the user |
-| gender | ```int``` |  | Not Null | gender of the user (0: 남자, 1: 여자, 2: 기타) |
+| age | ```String``` |  | Not Null | age of the user |
+| gender | ```String``` |  | Not Null | gender of the user |
 | image | ```Uri``` |  | Nullable | profile image of the user |
 
 ### History
@@ -74,22 +74,26 @@ Part ┬ CPU
 ## Laptop
 
 ### Laptop
+**manufacture와 brand에 사용되는 용어는 일정하게**
+
 | Field | Type | Key | Constraint | Description |
 |--------|--------|--------|--------|--------|
-| product_code | ```String``` | PK | Not Null | email that used to login |
-| manufacture | ```String``` |  | Not Null | nickname of the user |
-| brand | ```String``` |  | Not Null | age of the user |
-| device_type | ```String``` |  | Not Null | gender of the user (0: 남자, 1: 여자, 2: 기타) |
-| display_size | ```Uri``` |  | Nullable | profile image of the user |
-| weight | ```String``` |  | Not Null | kg |
-| ram_size | ```String``` |  | Not Null | GB |
+| product_code | ```String``` | PK | Not Null | product code |
+| manufacture | ```String``` |  | Not Null | 삼성/LG/ASUS/HP/Lenova |
+| brand | ```String``` |  | Not Null | category of device(always9, gram...) |
+| year | ```int``` | | Not Null | year of produced
+| device_type | ```String``` |  | Not Null |  | 2in1, tablet
+| display_size | ```String``` |  | Nullable | inch |
+| display_type | ```boolean``` | | Nullable | true: touchable/false: can not touch |
+| weight | ```float``` |  | Not Null | kg |
 | cpu_id | ```String``` |  | Not Null |  |
 | gpu_id | ```String``` |  | Nullable |  |
-| battery_size | ```String``` |  | Not Null | Wh |
-| storage_size | ```String``` |  | Not Null | GB |
-| storage_type | ```String``` |  | Not Null | SSD/HDD |
-
-
+| ram_size | ```int``` |  | Not Null | GB |
+| battery_size | ```float``` |  | Not Null | Wh |
+| storage_size | ```int``` |  | Not Null | GB |
+| storage_type | ```boolean``` |  | Not Null | true: SSD/false: HDD |
+| OS | ```String``` |  | Not Null | Window/Mac/null |
+| tenkey | ```boolean``` |  | Not Null | true: have ten key/false: ten key less |
 
 
 ### VendorLink
