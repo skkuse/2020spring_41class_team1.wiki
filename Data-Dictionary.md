@@ -102,12 +102,12 @@ ex) weight 리뷰가 100 0 100 0 -> 50
 | Field | Type | Key | Constraint | Description |
 |--------|--------|--------|--------|--------|
 | product_code | ```String``` | PK | Not Null | |
-| weight | ```int``` |  | Not Null | 가볍다/적당하다: 100, 무겁다: 0 |
-| battery | ```int``` |  | Not Null | 배터리가 오래간다: 100, 빨리 꺼진다: 0 |
-| graphic | ```int``` |  | Not Null | 게임/그래픽 프로그램이 잘 돌아간다: 100, 색감 표현이 안좋다: 0 |
-| performance | ```int``` |  | Not Null | 빠르다: 100, 버벅인다/느리다: 0 |
-| screenSize | ```int``` |  | Not Null | 화면이 크다: 100, 생각보다 작다: 0|
-| design |  ```int``` |  | Not Null | 이쁘다: 100, 별로다: 0|
+| weight | ```int``` |  | Nullable | 가볍다/적당하다: 100, 무겁다: 0 |
+| battery | ```int``` |  | Nullable | 배터리가 오래간다: 100, 빨리 꺼진다: 0 |
+| graphic | ```int``` |  | Nullable | 게임/그래픽 프로그램이 잘 돌아간다: 100, 색감 표현이 안좋다: 0 |
+| performance | ```int``` |  | Nullable | 빠르다: 100, 버벅인다/느리다: 0 |
+| screenSize | ```int``` |  | Nullable | 화면이 크다: 100, 생각보다 작다: 0|
+| design |  ```int``` |  | Nullable | 이쁘다: 100, 별로다: 0|
 
 
 
