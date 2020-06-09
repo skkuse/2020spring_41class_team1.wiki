@@ -146,8 +146,8 @@ GPU
 | display_size | ```float``` |  | Nullable | 단위: inch |
 | display_type | ```boolean``` | | Nullable | true: 터치 가능/false: 터치 불가|
 | weight | ```float``` |  | Not Null | 단위: kg |
-| cpu_id | ```int``` |  | Not Null |  |
-| gpu_id | ```int``` |  | Nullable |  |
+| cpu_id | ```int``` |  | Not Null | [CPU 링크](https://090501.tistory.com/738)에서 해당 CPU 순위 |
+| gpu_id | ```int``` |  | Nullable | [GPU 링크](https://090501.tistory.com/753)에서 해당 GPU 순위 |
 | ram_size | ```int``` |  | Not Null | 단위: GB |
 | battery_size | ```float``` |  | Not Null | 단위: Wh |
 | storage_size | ```int``` |  | Not Null | 단위: GB |
@@ -209,4 +209,4 @@ cpu_id, name, score는 [CPU 링크](https://090501.tistory.com/738)에서 각각
 | name | ```String``` | PK | Not Null | GPU 이름 |
 | score | ```int``` |  | Not Null |  |
 
-gpu_id, name, score는 [GPU 링크](https://090501.tistory.com/753?category=598214)에서 각각 순위, GPU모델, 점수
+gpu_id, name, score는 [GPU 링크](https://090501.tistory.com/753)에서 각각 순위, GPU모델, 점수
