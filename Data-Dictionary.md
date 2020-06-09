@@ -1,6 +1,7 @@
 # Wiki for Data Dictionary
 
-> This wiki was modified on June 1.
+> + _This wiki was modified in June 1._
+> + _This wiki was modified in June 9._
 
 
 ## Contents
@@ -17,6 +18,7 @@
 * [GPU](https://github.com/skkuse/2020spring_41class_team1/wiki/Data-Dictionary#gpu)
 
 ```
+[folder directory]
 User ┬ User
      ├ History
      ├ Cart
@@ -138,34 +140,30 @@ GPU
 | Field | Type | Key | Constraint | Description |
 |--------|--------|--------|--------|--------|
 | product_code | ```String``` | PK | Not Null | product code |
-| manufacture | ```String``` |  | Not Null | 삼성/LG/ASUS/HP/Lenova |
+| manufacture | ```String``` |  | Not Null | 아래 참고 |
 | brand | ```String``` |  | Not Null | category of device(always9, gram...) |
-| year | ```int``` | | Not Null | year of produced
-| device_type | ```String``` |  | Not Null |  | 2in1, tablet
-| display_size | ```float``` |  | Nullable | inch |
-| display_type | ```boolean``` | | Nullable | true: touchable/false: can not touch |
-| weight | ```float``` |  | Not Null | kg |
-| cpu_id | ```String``` |  | Not Null |  |
-| gpu_id | ```String``` |  | Nullable |  |
-| ram_size | ```int``` |  | Not Null | GB |
-| battery_size | ```float``` |  | Not Null | Wh |
-| storage_size | ```int``` |  | Not Null | GB |
+| year | ```int``` | | Not Null | 생산 연도 |
+| display_size | ```float``` |  | Nullable | 단위: inch |
+| display_type | ```boolean``` | | Nullable | true: 터치 가능/false: 터치 불가|
+| weight | ```float``` |  | Not Null | 단위: kg |
+| cpu_id | ```int``` |  | Not Null |  |
+| gpu_id | ```int``` |  | Nullable |  |
+| ram_size | ```int``` |  | Not Null | 단위: GB |
+| battery_size | ```float``` |  | Not Null | 단위: Wh |
+| storage_size | ```int``` |  | Not Null | 단위: GB |
 | storage_type | ```boolean``` |  | Not Null | true: SSD/false: HDD |
-| OS | ```String``` |  | Not Null | Window/Mac/null |
-| tenkey | ```boolean``` |  | Not Null | true: have ten key/false: ten key less |
-| minPrice | ```int``` | | Not Null | 단위: 천원|
+| OS | ```int``` |  | Not Null | 아래 참고 |
+| minPrice | ```int``` | | Not Null | 단위: 원|
 
 **manufacture**
 | 삼성전자 | LG전자 | Acer | Asus | Dell | HP | Lenovo | MSI | Microsoft | Mac |
 |--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|
 
 **OS**
-| Window 10 | Mac | Linux | Chrome | null |
+| -1 | 0 | 1| 2 | 3 |
 |--------|--------|--------|--------|--------|
+| null | Window 10 | Mac | Linux | Chrome |
 
-**device_type**
-| Ultrabook | Netbook/Tablet | High Performance |
-|--------|--------|--------|
 
 
 ### Review
@@ -188,9 +186,9 @@ ex) weight 리뷰가 100 0 100 0 -> 50
 |--------|--------|--------|--------|--------|
 | product_code | ```String``` | PK | Not Null | product code of the laptop |
 | vendor_name | ```String``` |  | Not Null | name of the vendor(11번가, G마켓, 옥션, 쿠팡, 티몬, 인터파크, ..) 11번가에 가격이 다른 여러가지 판매자가 존재할 경우 여러개 만듦. |
-| price | ```String``` | | Not Null | '원' 빼고 숫자만
-| shipping | ```String``` | | Not null | '원 빼고 숫자만. 무료배송일경우 0 입력
-| link | ```String``` | | Not Null | age of the user |
+| price | ```int``` | | Not Null | 단위: 원 |
+| shipping | ```int``` | | Not null | 단위: 원. 무료배송일경우 0 입력
+| link | ```String``` | | Not Null |  |
 
 
 ## Part
@@ -198,25 +196,17 @@ ex) weight 리뷰가 100 0 100 0 -> 50
 ### CPU
 | Field | Type | Key | Constraint | Description |
 |--------|--------|--------|--------|--------|
-| name | ```String``` | PK | Not Null | product code of the laptop |
-| manufacture | ```String``` |  | Not Null | Intel, AMD |
-| type | ```String``` |  | Not Null | i9, i7, i5, ... |
-| core | ```int``` |  | Not Null | num of core of the cpu |
-| score | ```String``` |  | Not Null | cpu 종류별로 점수 표 만들어놓은 사이트 있는데, 거기 참고해서 작성 |
+| cpu_id | ```int``` | PK | Not Null | |
+| name | ```String``` | PK | Not Null | CPU 이름 |
+| score | ```int``` |  | Not Null |  |
 
-**OS**
-| Intel | AMD |
-|--------|--------|
+cpu_id, name, score는 [CPU 링크](https://090501.tistory.com/738)에서 각각 순위, CPU 모델, 점수
 
 ### GPU
 | Field | Type | Key | Constraint | Description |
 |--------|--------|--------|--------|--------|
-| name | ```String``` | PK | Not Null | product code of the gpu |
-| manufacture | ```String``` |  | Not Null | Intel, AMD, NVIDIA |
-| type | ```String``` | | Not Null | ex) GeForce...
-| vram | ```int``` |  | Not Null | vram capacity |
-| score | ```String``` |  | Not Null | gpu 종류별로 점수 표 만들어놓은 사이트 있는데, 거기 참고해서 작성 |
+| gpu_id | ```int``` | PK | Not Null | |
+| name | ```String``` | PK | Not Null | GPU 이름 |
+| score | ```int``` |  | Not Null |  |
 
-**manufacture**
-| Intel | AMD | NVIDIA |
-|--------|--------|--------|
+gpu_id, name, score는 [GPU 링크](https://090501.tistory.com/753?category=598214)에서 각각 순위, GPU모델, 점수
